@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demon Slayer Saga - Guide Visuel Symétrique</title>
+    <style>
+        /* Base de la page en Noir et Bleu Ciel */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000000; /* Fond Noir pur */
+            color: #87CEEB; /* Texte Bleu Ciel par défaut */
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #87CEEB;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            border-bottom: 2px solid #87CEEB;
+            padding-bottom: 15px;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        /* Grille principale : Symétrie parfaite sur 3 colonnes pour PC */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px; /* Espace uniforme entre les cartes */
+            max-width: 1100px;
+            width: 100%;
+        }
+
+        /* Style des cartes */
+        .card {
+            background-color: #0a0a0a; /* Noir très légèrement plus clair */
+            border: 1px solid #87CEEB;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(135, 206, 235, 0.1);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Aligne les éléments */
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 25px rgba(135, 206, 235, 0.4);
+        }
+
+        /* Style des images pour qu'elles soient uniformes */
+        img {
+            width: 100%;
+            height: 380px; /* Hauteur fixe pour la symétrie */
+            object-fit: cover; /* Recadre l'image sans la déformer */
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        /* Titres de cartes en blanc pour le contraste */
+        h3 {
+            color: #ffffff;
+            margin: 10px 0;
+            font-size: 1.2em;
+            font-weight: 600;
+        }
+
+        /* Style du bouton "Explorer" */
+        .btn {
+            display: block;
+            padding: 12px;
+            margin-top: 15px;
+            color: #87CEEB;
+            text-decoration: none;
+            border: 2px solid #87CEEB;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.95em;
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #87CEEB;
+            color: #000000; /* Le texte devient noir au survol */
+        }
+
+        /* Adaptation Responsive pour Mobiles et Tablettes */
+        @media (max-width: 900px) {
+            .grid { grid-template-columns: repeat(2, 1fr); } /* 2 colonnes */
+        }
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; } /* 1 colonne */
+            img { height: 300px; } /* Images plus petites sur mobile */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Demon Slayer Saga</h1>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/6/62/Saison_1_Key_Visual.png" alt="Saison 1 Image">
+            <h3>Saison 1 : L'Origine</h3>
+            <a href="https://www.crunchyroll.com/fr/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba" class="btn" target="_blank">Explorer</a>
+        </div>
+
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/6/6e/Mugen_Train_Arc_Key_Visual.png" alt="Mugen Train Image">
+            <h3>Film : Train de l'Infini</h3>
+            <a href="https://www.crunchyroll.com/fr/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba" class="btn" target="_blank">Explorer</a>
+        </div>
+
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/d/d6/Entertainment_District_Arc_Key_Visual.png" alt="Saison 2 Image">
+            <h3>Saison 2 : Le Quartier</h3>
+            <a href="https://www.crunchyroll.com/fr/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba" class="btn" target="_blank">Explorer</a>
+        </div>
+
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/2/23/Swordsmith_Village_Arc_Key_Visual.png" alt="Saison 3 Image">
+            <h3>Saison 3 : Les Forgerons</h3>
+            <a href="https://www.crunchyroll.com/fr/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba" class="btn" target="_blank">Explorer</a>
+        </div>
+
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/c/ca/Hashira_Training_Arc_Key_Visual_3.png" alt="Saison 4 Image">
+            <h3>Saison 4 : Les Piliers</h3>
+            <a href="https://www.crunchyroll.com/fr/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba" class="btn" target="_blank">Explorer</a>
+        </div>
+
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/1/1d/Muzan_Anime_Face.png" alt="Final Image">
+            <h3>Final : Forteresse Infinie</h3>
+            <a href="https://www.crunchyroll.com/fr/news" class="btn" target="_blank">Explorer</a>
+        </div>
+    </div>
+
+</body>
+</html>
